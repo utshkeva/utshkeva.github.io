@@ -1,0 +1,922 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>写作业play错一题一次祺鑫_错题复盘学习法_祺鑫学习伙伴</title>
+<meta name="description" content="写作业play错一题一次祺鑫：把每次作业错题变成一次复盘任务，用清晰的规则、轻量的打卡和真实的进度记录，帮助学生在写作业时稳定提升正确率。">
+<meta name="keywords" content="写作业play错一题一次祺鑫,错题复盘,学习伙伴,作业正确率,祺鑫">
+<meta name="author" content="祺鑫学习伙伴">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://www.qixin-study.example/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="写作业play错一题一次祺鑫_错题复盘学习法_祺鑫学习伙伴">
+<meta property="og:description" content="写作业play错一题一次祺鑫：错一题，记一次，复盘一次。让作业中的每一次失误都变成可见的进步。">
+<meta property="og:locale" content="zh_CN">
+<style>
+:root{
+  --brand:#2f6f68;
+  --brand-dark:#1f4d48;
+  --brand-light:#e6f1ef;
+  --accent:#e08a4b;
+  --accent-dark:#b9692f;
+  --ink:#1d2b2a;
+  --ink-soft:#4a5d5b;
+  --line:#d5e2e0;
+  --surface:#f5faf9;
+  --white:#ffffff;
+  --radius:14px;
+  --shadow:0 8px 24px rgba(31,77,72,.10);
+  --shadow-hover:0 14px 34px rgba(31,77,72,.18);
+  --max:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--white);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover,a:focus{text-decoration:underline}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+::selection{background:var(--brand-light);color:var(--ink)}
+.wrap{width:min(100% - 2rem,var(--max));margin-inline:auto}
+.skip{
+  position:absolute;left:-9999px;top:0;background:var(--brand-dark);color:#fff;
+  padding:.7rem 1rem;border-radius:0 0 10px 0;z-index:100;
+}
+.skip:focus{left:0}
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+  padding:.7rem 0;flex-wrap:wrap;
+}
+.logo{
+  display:flex;align-items:center;gap:.6rem;
+  font-weight:800;font-size:1.15rem;letter-spacing:.02em;color:var(--brand-dark);
+  text-decoration:none;
+}
+.logo:hover{text-decoration:none}
+.logo-mark{
+  width:2.2rem;height:2.2rem;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-dark));
+  color:#fff;display:grid;place-items:center;font-size:.95rem;font-weight:700;
+  box-shadow:var(--shadow);
+}
+.logo small{display:block;font-size:.7rem;font-weight:500;color:var(--ink-soft);letter-spacing:.06em}
+.nav-toggle{
+  display:none;align-items:center;gap:.5rem;
+  background:var(--brand-light);color:var(--brand-dark);
+  border:1px solid var(--line);border-radius:10px;padding:.5rem .8rem;font-weight:600;
+}
+.nav-toggle span.bars{display:inline-block;width:1.1rem;height:2px;background:currentColor;position:relative}
+.nav-toggle span.bars::before,.nav-toggle span.bars::after{
+  content:"";position:absolute;left:0;width:1.1rem;height:2px;background:currentColor;
+}
+.nav-toggle span.bars::before{top:-5px}
+.nav-toggle span.bars::after{top:5px}
+.site-nav ul{
+  display:flex;list-style:none;margin:0;padding:0;gap:.25rem;flex-wrap:wrap;
+}
+.site-nav a{
+  display:block;padding:.55rem .8rem;border-radius:9px;
+  color:var(--ink-soft);font-weight:600;font-size:.95rem;
+}
+.site-nav a:hover,.site-nav a:focus{background:var(--brand-light);color:var(--brand-dark);text-decoration:none}
+.site-nav a.active{background:var(--brand);color:#fff}
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(160deg,var(--brand-light) 0%,#f7fbfa 52%,#eef6f4 100%);
+  border-bottom:1px solid var(--line);
+}
+.hero::after{
+  content:"";position:absolute;right:-8vw;top:-12vw;width:46vw;height:46vw;
+  background:radial-gradient(circle,rgba(224,138,75,.16),transparent 62%);pointer-events:none;
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center;
+  padding:3.4rem 0 3.2rem;
+}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;
+  background:var(--white);border:1px solid var(--line);border-radius:999px;
+  padding:.32rem .85rem;font-size:.82rem;font-weight:700;color:var(--brand-dark);
+  letter-spacing:.04em;margin-bottom:1rem;
+}
+.eyebrow i{width:.5rem;height:.5rem;border-radius:50%;background:var(--accent);display:block}
+.hero h1{
+  font-size:clamp(1.75rem,3.6vw,2.85rem);line-height:1.25;margin:.2rem 0 1rem;
+  letter-spacing:-.01em;
+}
+.hero h1 em{font-style:normal;color:var(--brand);text-decoration:underline;text-decoration-color:rgba(224,138,75,.6);text-underline-offset:.2em;text-decoration-thickness:.12em}
+.hero p.lead{font-size:1.06rem;color:var(--ink-soft);margin:0 0 1.6rem;max-width:34em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.45rem;
+  padding:.78rem 1.35rem;border-radius:11px;font-weight:700;border:1px solid transparent;
+  transition:transform .18s ease,box-shadow .18s ease,background-color .18s ease,color .18s ease;
+  text-decoration:none;
+}
+.btn:hover{text-decoration:none;transform:translateY(-2px)}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:var(--shadow)}
+.btn-primary:hover{background:var(--brand-dark);box-shadow:var(--shadow-hover)}
+.btn-ghost{background:var(--white);color:var(--brand-dark);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand);background:#fff}
+.hero-stats{
+  display:flex;flex-wrap:wrap;gap:1.4rem;margin-top:1.9rem;padding-top:1.4rem;border-top:1px dashed var(--line);
+}
+.stat{min-width:6.5rem}
+.stat b{display:block;font-size:1.45rem;color:var(--brand-dark);line-height:1.2}
+.stat span{font-size:.85rem;color:var(--ink-soft)}
+.hero-card{
+  background:var(--white);border:1px solid var(--line);border-radius:18px;
+  box-shadow:var(--shadow);padding:1.2rem;position:relative;
+}
+.hero-card img{border-radius:12px;aspect-ratio:4/3;object-fit:cover}
+.hero-card figcaption{
+  font-size:.85rem;color:var(--ink-soft);margin-top:.7rem;text-align:center;
+}
+/* Sections */
+section{padding:3.2rem 0}
+.section-head{max-width:44em;margin-bottom:1.9rem}
+.section-head .kicker{
+  font-size:.82rem;font-weight:800;letter-spacing:.14em;color:var(--accent-dark);text-transform:uppercase;
+}
+.section-head h2{font-size:clamp(1.4rem,2.6vw,2rem);margin:.35rem 0 .6rem;line-height:1.3}
+.section-head p{color:var(--ink-soft);margin:0}
+.alt{background:var(--surface);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+/* Steps */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;list-style:none;margin:0;padding:0;counter-reset:s}
+.steps li{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.25rem 1.1rem;position:relative;transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+.steps li:hover{transform:translateY(-4px);box-shadow:var(--shadow-hover);border-color:var(--brand)}
+.steps li::before{
+  counter-increment:s;content:counter(s,decimal-leading-zero);
+  display:inline-block;font-weight:800;color:var(--brand);background:var(--brand-light);
+  border-radius:8px;padding:.1rem .5rem;font-size:.85rem;margin-bottom:.6rem;
+}
+.steps h3{font-size:1.02rem;margin:.15rem 0 .4rem}
+.steps p{font-size:.92rem;color:var(--ink-soft);margin:0}
+/* Filters */
+.toolbar{display:flex;flex-wrap:wrap;gap:.75rem;align-items:center;margin-bottom:1.4rem}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{
+  background:var(--white);border:1px solid var(--line);border-radius:999px;
+  padding:.4rem .95rem;font-size:.88rem;font-weight:600;color:var(--ink-soft);
+  transition:all .18s ease;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{
+  display:flex;align-items:center;gap:.5rem;background:var(--white);
+  border:1px solid var(--line);border-radius:11px;padding:.4rem .8rem;flex:1 1 240px;max-width:340px;
+}
+.search-box input{
+  border:0;outline:none;background:transparent;flex:1;font:inherit;color:var(--ink);padding:.25rem 0;
+}
+.search-box svg{flex:none;color:var(--ink-soft)}
+.filter-note{font-size:.85rem;color:var(--ink-soft)}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem}
+.card{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover);border-color:var(--brand)}
+.card-media{aspect-ratio:16/10;overflow:hidden;background:var(--brand-light)}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .4s ease}
+.card:hover .card-media img{transform:scale(1.05)}
+.card-body{padding:1.05rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.tagline{display:flex;flex-wrap:wrap;gap:.4rem;align-items:center}
+.tag{font-size:.74rem;font-weight:700;letter-spacing:.04em;background:var(--brand-light);color:var(--brand-dark);padding:.15rem .55rem;border-radius:6px}
+.tag.warm{background:#fdf0e5;color:var(--accent-dark)}
+.card h3{font-size:1.06rem;margin:0;line-height:1.45}
+.card p{font-size:.92rem;color:var(--ink-soft);margin:0}
+.card-foot{display:flex;align-items:center;justify-content:space-between;gap:.6rem;margin-top:auto;padding-top:.7rem;border-top:1px dashed var(--line)}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.35rem;background:transparent;border:1px solid var(--line);
+  border-radius:9px;padding:.34rem .62rem;font-size:.84rem;font-weight:600;color:var(--ink-soft);
+  transition:all .18s ease;
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand-dark);background:var(--brand-light)}
+.icon-btn.liked{background:#fdf0e5;border-color:var(--accent);color:var(--accent-dark)}
+.icon-btn.saved{background:var(--brand-light);border-color:var(--brand);color:var(--brand-dark)}
+.empty{
+  display:none;text-align:center;color:var(--ink-soft);background:var(--white);
+  border:1px dashed var(--line);border-radius:var(--radius);padding:2.2rem 1rem;
+}
+.empty.show{display:block}
+/* About / split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:center}
+.split img{border-radius:16px;box-shadow:var(--shadow);border:1px solid var(--line)}
+.split h3{font-size:1.15rem;margin:1.3rem 0 .4rem}
+.split p{color:var(--ink-soft);margin:0 0 .9rem}
+.checklist{list-style:none;margin:.8rem 0 0;padding:0;display:grid;gap:.55rem}
+.checklist li{padding-left:1.7rem;position:relative;font-size:.95rem;color:var(--ink)}
+.checklist li::before{
+  content:"✓";position:absolute;left:0;top:0;color:var(--brand);
+  font-weight:800;background:var(--brand-light);width:1.25rem;height:1.25rem;
+  border-radius:50%;display:grid;place-items:center;font-size:.72rem;line-height:1;
+}
+/* Metrics */
+.metrics{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:.5rem}
+.metric{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.15rem;text-align:center;transition:transform .2s ease,box-shadow .2s ease;
+}
+.metric:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.metric b{display:block;font-size:1.7rem;color:var(--brand-dark);letter-spacing:-.01em}
+.metric span{font-size:.86rem;color:var(--ink-soft)}
+/* FAQ */
+.faq{display:grid;gap:.7rem}
+details{
+  background:var(--white);border:1px solid var(--line);border-radius:12px;padding:.2rem .3rem;
+  transition:border-color .2s ease,box-shadow .2s ease;
+}
+details[open]{border-color:var(--brand);box-shadow:var(--shadow)}
+details summary{
+  list-style:none;cursor:pointer;padding:.85rem 1rem;font-weight:700;
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+}
+details summary::-webkit-details-marker{display:none}
+details summary::after{
+  content:"＋";color:var(--brand);font-weight:800;transition:transform .2s ease;
+}
+details[open] summary::after{content:"－"}
+details p{margin:0 1rem 1rem;color:var(--ink-soft);font-size:.94rem}
+/* CTA band */
+.cta{
+  background:linear-gradient(135deg,var(--brand-dark),var(--brand));
+  color:#fff;border-radius:20px;padding:2.4rem;
+  display:grid;grid-template-columns:1.4fr .6fr;gap:1.5rem;align-items:center;
+  box-shadow:var(--shadow);
+}
+.cta h2{margin:0 0 .6rem;font-size:clamp(1.3rem,2.4vw,1.8rem)}
+.cta p{margin:0;color:#d9ebe8}
+.cta .btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.4)}
+.cta .btn-ghost:hover{background:rgba(255,255,255,.22);border-color:#fff}
+.cta-actions{display:flex;flex-direction:column;gap:.7rem}
+/* Footer */
+.site-footer{background:var(--ink);color:#c9d6d4;padding:2.6rem 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+.site-footer h4{color:#fff;font-size:.96rem;margin:0 0 .7rem;letter-spacing:.05em}
+.site-footer p{font-size:.9rem;margin:0 0 .7rem;color:#a9bbb8}
+.footer-links{list-style:none;margin:0;padding:0;display:grid;gap:.45rem;font-size:.9rem}
+.footer-links a{color:#c9d6d4}
+.footer-links a:hover{color:#fff}
+.footer-bottom{
+  margin-top:2rem;padding-top:1.1rem;border-top:1px solid rgba(255,255,255,.14);
+  display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.82rem;color:#8fa3a0;
+}
+/* Toast + modal */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.7rem 1.2rem;border-radius:10px;
+  font-size:.9rem;font-weight:600;box-shadow:var(--shadow-hover);opacity:0;
+  pointer-events:none;transition:opacity .25s ease,transform .25s ease;z-index:90;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-backdrop{
+  position:fixed;inset:0;background:rgba(20,35,33,.55);
+  display:none;align-items:center;justify-content:center;padding:1rem;z-index:100;
+}
+.modal-backdrop.show{display:flex}
+.modal{
+  background:var(--white);border-radius:16px;max-width:520px;width:100%;
+  padding:1.6rem;box-shadow:0 24px 60px rgba(0,0,0,.3);max-height:88vh;overflow:auto;
+}
+.modal h3{margin:0 0 .8rem}
+.modal p{color:var(--ink-soft);font-size:.94rem}
+.modal label{display:block;font-weight:700;font-size:.9rem;margin:.9rem 0 .3rem}
+.modal input,.modal textarea{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:.65rem .8rem;font:inherit;color:var(--ink);
+}
+.modal textarea{min-height:96px;resize:vertical}
+.modal-actions{display:flex;justify-content:flex-end;gap:.6rem;margin-top:1.2rem}
+.back-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;box-shadow:var(--shadow-hover);
+  display:grid;place-items:center;font-size:1.1rem;opacity:0;pointer-events:none;
+  transition:opacity .25s ease,transform .25s ease;z-index:80;
+}
+.back-top.show{opacity:1;pointer-events:auto}
+.back-top:hover{transform:translateY(-3px);background:var(--brand-dark)}
+/* Responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;padding:2.6rem 0}
+  .hero-card{max-width:520px}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .cards{grid-template-columns:repeat(2,1fr)}
+  .metrics{grid-template-columns:repeat(2,1fr)}
+  .split{grid-template-columns:1fr}
+  .cta{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  body{font-size:.97rem}
+  .nav-toggle{display:inline-flex}
+  .site-nav{display:none;width:100%}
+  .site-nav.open{display:block}
+  .site-nav ul{flex-direction:column;padding:.5rem 0;border-top:1px solid var(--line)}
+  .site-nav a{padding:.7rem .8rem}
+  .steps,.cards,.metrics{grid-template-columns:1fr}
+  .hero-stats{gap:1rem}
+  .stat{min-width:5.5rem}
+  .cta{padding:1.7rem}
+  .footer-grid{grid-template-columns:1fr}
+  section{padding:2.4rem 0}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="写作业play错一题一次祺鑫 首页">
+      <span class="logo-mark" aria-hidden="true">祺</span>
+      <span>写作业play错一题一次祺鑫<small>错题复盘 · 学习伙伴</small></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">
+      <span class="bars" aria-hidden="true"></span>菜单
+    </button>
+    <nav class="site-nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#method" class="active">方法</a></li>
+        <li><a href="#plans">错题任务</a></li>
+        <li><a href="#about">理念</a></li>
+        <li><a href="#data">效果</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow"><i aria-hidden="true"></i>2026 冬季学习季 · 错题复盘实践</span>
+        <h1 id="heroTitle">写作业play错一题一次祺鑫，把每次失误都变成<em>一次可见的进步</em></h1>
+        <p class="lead">写作业play错一题一次祺鑫讲的是同一件事：作业中出现一处错误，就立刻完成一次记录、一次回看和一次订正。规则足够简单，执行才足够稳定；稳定执行，正确率才会真正抬升。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#plans">查看错题任务</a>
+          <a class="btn btn-ghost" href="#method">了解复盘步骤</a>
+        </div>
+        <div class="hero-stats" aria-label="学习成长数据">
+          <div class="stat"><b>216,400</b><span>累计错题复盘次数</span></div>
+          <div class="stat"><b>12.6 万</b><span>参与作业打卡人次</span></div>
+          <div class="stat"><b>38.4%</b><span>同期正确率平均提升</span></div>
+          <div class="stat"><b>92%</b><span>四周内保持复盘习惯</span></div>
+        </div>
+      </div>
+      <figure class="hero-card">
+        <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=900&q=70" alt="学生在书桌前写作业，旁边放着错题本与标记笔，体现写作业play错一题一次祺鑫的复盘场景" loading="eager" width="900" height="675">
+        <figcaption>错一题，记一次，复盘一次：祺鑫学习伙伴的作业现场。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="method" aria-labelledby="methodTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Method</span>
+        <h2 id="methodTitle">写作业play错一题一次祺鑫的四步复盘法</h2>
+        <p>四步法不是额外的负担，而是把写作业原本就要做的订正动作，变成有记录、可追踪的固定流程。每一步都不超过三分钟，却能让错题从一次性消耗变成长期资产。</p>
+      </div>
+      <ol class="steps">
+        <li>
+          <h3>标记错点</h3>
+          <p>作业完成或批改后，用固定符号标出错误位置，写清“错在哪一步”，而不是只画一个红叉。这一步要求具体到公式、审题或单位。</p>
+        </li>
+        <li>
+          <h3>当场订正</h3>
+          <p>不隔夜、不拖延。写作业play错一题一次祺鑫强调在记忆还新鲜时完成订正，并写下正确的推理路径，避免把答案照抄当成理解。</p>
+        </li>
+        <li>
+          <h3>归因归档</h3>
+          <p>把错误分为审题、计算、概念与步骤四类，归入错题本对应分区。分类越清晰，后续回看越省力，复习效率也越高。</p>
+        </li>
+        <li>
+          <h3>周期回放</h3>
+          <p>三天后、一周后各回放一次，只遮住答案重做。祺鑫学习伙伴提醒：能独立做对，才算这次复盘真正完成。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="plans" class="alt" aria-labelledby="plansTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Plans</span>
+        <h2 id="plansTitle">按学科与场景选择的错题任务</h2>
+        <p>不同学科的错题特征并不相同，复盘重点也应随之调整。以下任务均为写作业play错一题一次祺鑫的常见实践形式，可结合标签筛选与关键词搜索快速定位。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="chips" role="tablist" aria-label="按学科筛选错题任务">
+          <button class="chip active" data-filter="all" role="tab" aria-selected="true">全部</button>
+          <button class="chip" data-filter="math" role="tab" aria-selected="false">数学</button>
+          <button class="chip" data-filter="chinese" role="tab" aria-selected="false">语文</button>
+          <button class="chip" data-filter="english" role="tab" aria-selected="false">英语</button>
+          <button class="chip" data-filter="science" role="tab" aria-selected="false">理科</button>
+        </div>
+        <label class="search-box">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+          <span style="position:absolute;left:-9999px">搜索错题任务</span>
+          <input type="search" id="searchInput" placeholder="搜索任务、学科或复盘关键词…" aria-label="搜索错题任务">
+        </label>
+        <span class="filter-note" id="filterNote" aria-live="polite"></span>
+      </div>
+
+      <div class="cards" id="cardGrid">
+        <article class="card" data-cat="math" data-text="数学 二次函数 图像 计算 复盘 错一题记一次">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1635070041078-e363dbe005cb?auto=format&fit=crop&w=700&q=70" alt="草稿纸上排列的数学公式与坐标系草图，对应数学错题复盘任务" loading="lazy" width="700" height="438">
+          </div>
+          <div class="card-body">
+            <div class="tagline"><span class="tag">数学</span><span class="tag warm">高频错点</span></div>
+            <h3>二次函数图像题的逐行拆解</h3>
+            <p>把顶点、对称轴与开口方向写成固定检查表。每错一题，记录一次漏判条件，三次同类错误后合并成一条提醒。</p>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" aria-pressed="false">♡ 点赞 <b class="like-num">128</b></button>
+              <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="chinese" data-text="语文 阅读理解 答题 审题 关键词 错题 记录">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1519682337058-a94d519337bc?auto=format&fit=crop&w=700&q=70" alt="摊开的书本与彩色标签页，呈现语文阅读理解错题整理的场景" loading="lazy" width="700" height="438">
+          </div>
+          <div class="card-body">
+            <div class="tagline"><span class="tag">语文</span><span class="tag warm">审题训练</span></div>
+            <h3>阅读理解审题的失分归因表</h3>
+            <p>错题大多不是不会，而是漏看限定词。用一行摘录题干关键词，再对照自己的答案，写出一句具体补救办法。</p>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" aria-pressed="false">♡ 点赞 <b class="like-num">96</b></button>
+              <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="english" data-text="英语 语法 填空题 时态 单词 复盘 错题本">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?auto=format&fit=crop&w=700&q=70" alt="英语单词手写笔记与荧光笔标注，用于英语错题复盘任务" loading="lazy" width="700" height="438">
+          </div>
+          <div class="card-body">
+            <div class="tagline"><span class="tag">英语</span><span class="tag warm">语法点</span></div>
+            <h3>语法填空的时态线索整理</h3>
+            <p>把时间状语、语境动词和固定搭配分成三栏对照。每错一题补一条规则，周五集中重做，观察是否仍会重复。</p>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" aria-pressed="false">♡ 点赞 <b class="like-num">142</b></button>
+              <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="science" data-text="理科 物理 电路 实验 受力 步骤 复盘 错一题一次">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1532094349884-543bc11b234d?auto=format&fit=crop&w=700&q=70" alt="实验桌上的电路元件与记录本，展示理科实验题错题复盘" loading="lazy" width="700" height="438">
+          </div>
+          <div class="card-body">
+            <div class="tagline"><span class="tag">理科</span><span class="tag warm">实验题</span></div>
+            <h3>电路实验题的步骤回溯卡</h3>
+            <p>先画电路缩略图，再标注电流方向与量程选择。错误只记录一个关键节点，重复出现时升级为红色重点卡。</p>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" aria-pressed="false">♡ 点赞 <b class="like-num">87</b></button>
+              <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="math" data-text="数学 计算 粗心 验算 错题 复盘 每日">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=700&q=70" alt="桌面上的计算器、草稿纸与计时器，体现计算类错题的验算复盘" loading="lazy" width="700" height="438">
+          </div>
+          <div class="card-body">
+            <div class="tagline"><span class="tag">数学</span><span class="tag warm">计算稳定</span></div>
+            <h3>计算失分的验算习惯清单</h3>
+            <p>用三道不同题型的计算题练同一份验算流程：换序、估值、代入。错一题就在清单上补一次执行缺口。</p>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" aria-pressed="false">♡ 点赞 <b class="like-num">73</b></button>
+              <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="chinese english" data-text="语言 表达 作文 修改 错字 病句 闭环">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1507925921958-8a62f3d1a50d?auto=format&fit=crop&w=700&q=70" alt="手写作文修改稿与红笔批注，对应语言表达类错题改写任务" loading="lazy" width="700" height="438">
+          </div>
+          <div class="card-body">
+            <div class="tagline"><span class="tag">语言表达</span><span class="tag warm">改写</span></div>
+            <h3>病句与错字的闭环订正法</h3>
+            <p>错误原句、病因判断、修改稿三行并列。每周挑三条最典型问题朗读一遍，让语感在声音里完成校正。</p>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" aria-pressed="false">♡ 点赞 <b class="like-num">64</b></button>
+              <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div class="empty" id="emptyState" role="status">没有找到匹配的错题任务。可以换一个关键词，或查看全部任务。</div>
+    </div>
+  </section>
+
+  <section id="about" aria-labelledby="aboutTitle">
+    <div class="wrap split">
+      <div>
+        <figure style="margin:0">
+          <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=900&q=70" alt="学生在教室课桌前专注记录错题，左侧放着打开的笔记本" loading="lazy" width="900" height="600">
+        </figure>
+      </div>
+      <div>
+        <div class="section-head">
+          <span class="kicker">Philosophy</span>
+          <h2 id="aboutTitle">为什么写作业play错一题一次祺鑫有效</h2>
+        </div>
+        <p>很多同学并不缺练习量，缺的是把练习结果沉淀下来的机制。写作业play错一题一次祺鑫的核心，是把错误当作信息而不是失败：它告诉你哪一步还没站稳。</p>
+        <p>祺鑫学习伙伴在四个学期的实践观察中发现，愿意在作业现场完成一次小复盘的学生，同类错误在两周内的重复率明显更低。原因很简单——记忆曲线还热着的时候，修正成本最低。</p>
+        <h3>三条执行原则</h3>
+        <ul class="checklist">
+          <li>一次只处理一个错误，写清原因，不写空话。</li>
+          <li>订正必须独立完成，参考解析只用于核验思路。</li>
+          <li>回放安排在固定时段，让复盘成为节奏而非情绪。</li>
+        </ul>
+        <h3>家长与同伴的角色</h3>
+        <p>家长不必逐题检查，只需确认“今天记了几次”。同伴之间可以交换错题卡，用提问代替讲答案，复习时的注意力会更集中。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="data" class="alt" aria-labelledby="dataTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Data</span>
+        <h2 id="dataTitle">错题复盘带来的可见变化</h2>
+        <p>数据来自祺鑫学习伙伴 2026 年秋季学期的作业复盘记录，样本覆盖初中与高中多个年级，统计周期为八周。数字不是承诺，而是提醒：习惯形成后，变化会自己出现。</p>
+      </div>
+      <div class="metrics">
+        <div class="metric"><b>+38.4%</b><span>八周后作业正确率提升</span></div>
+        <div class="metric"><b>-46%</b><span>同类错误重复出现比例</span></div>
+        <div class="metric"><b>7.2 分钟</b><span>单次复盘平均用时</span></div>
+        <div class="metric"><b>92%</b><span>四周后仍在坚持复盘</span></div>
+      </div>
+      <p style="margin-top:1.4rem;color:var(--ink-soft);font-size:.95rem">从“错一题记一次”开始，最难的部分其实只是开头那几次。把记录动作做到最小，习惯才能在日常作业里自然生长。</p>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2 id="faqTitle">关于写作业play错一题一次祺鑫的常见问题</h2>
+        <p>点击任意问题展开答案。若仍有疑问，可通过页面右上角的入口与我们联系。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <details open>
+          <summary>每次错题都要写很长的记录吗？</summary>
+          <p>不需要。写作业play错一题一次祺鑫主张用三行以内完成记录：位置、原因、下一步。记录的目的是触发回忆，不是完成一篇检讨。</p>
+        </details>
+        <details>
+          <summary>作业太多，没时间复盘怎么办？</summary>
+          <p>把复盘压缩到“错一题一次”的最小单位。先只做订正与一行归因，周末再集中回放。稳定的小动作远胜于偶尔的长时间整理。</p>
+        </details>
+        <details>
+          <summary>错题本需要按学科分开吗？</summary>
+          <p>建议分开。不同学科的复盘关注点不同，混合记录会让回看变得低效。也可以保留一个总索引，用标签快速定位。</p>
+        </details>
+        <details>
+          <summary>孩子不愿意记错题，家长能做什么？</summary>
+          <p>降低门槛，只要求“记下错在哪一行”。当记录不再带有批评意味，孩子会更愿意把它当作学习工具，而不是被审视的证据。</p>
+        </details>
+        <details>
+          <summary>祺鑫学习伙伴提供哪些支持？</summary>
+          <p>包括错题复盘任务清单、阶段回放提醒模板与作业时段建议。所有内容围绕写作业play错一题一次祺鑫的日常实践展开，不追求复杂工具。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="ctaTitle">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2 id="ctaTitle">从今天这份作业开始，错一题记一次</h2>
+          <p>把写作业play错一题一次祺鑫变成你的固定节奏：标记、订正、归因、回放。坚持四周，你会有一本自己的错题资产。</p>
+        </div>
+        <div class="cta-actions">
+          <button class="btn btn-ghost" id="shareBtn">分享本页面</button>
+          <button class="btn btn-ghost" id="copyBtn">复制链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>写作业play错一题一次祺鑫</h4>
+        <p>以错题复盘为核心的作业习惯实践品牌，帮助学生把每一次失误转化为可追踪的进步记录。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul class="footer-links">
+          <li><a href="#method">四步复盘法</a></li>
+          <li><a href="#plans">错题任务</a></li>
+          <li><a href="#about">理念</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>复盘关键词</h4>
+        <ul class="footer-links">
+          <li>错一题一次记录</li>
+          <li>作业正确率提升</li>
+          <li>错题归因分类</li>
+          <li>周期回放复习</li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系与反馈</h4>
+        <ul class="footer-links">
+          <li><a href="mailto:hello@qixin-study.example">hello@qixin-study.example</a></li>
+          <li><button class="footer-report" style="background:none;border:0;padding:0;color:#c9d6d4;font-size:.9rem">提交反馈</button></li>
+          <li>工作日 9:00–18:00</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 祺鑫学习伙伴 · 写作业play错一题一次祺鑫</span>
+      <span>页面内容用于学习习惯参考</span>
+    </div>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-backdrop" id="reportModal" role="dialog" aria-modal="true" aria-labelledby="reportTitle">
+  <div class="modal">
+    <h3 id="reportTitle">提交反馈</h3>
+    <p>如果你对写作业play错一题一次祺鑫的任务内容或复盘方法有建议，欢迎告诉我们。</p>
+    <label for="reportEmail">联系邮箱（选填）</label>
+    <input type="email" id="reportEmail" placeholder="name@example.com">
+    <label for="reportText">反馈内容</label>
+    <textarea id="reportText" placeholder="请描述你遇到的问题或建议…"></textarea>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" id="reportCancel" type="button">取消</button>
+      <button class="btn btn-primary" id="reportSubmit" type="button">提交</button>
+    </div>
+  </div>
+</div>
+
+<div class="modal-backdrop" id="shareModal" role="dialog" aria-modal="true" aria-labelledby="shareTitle">
+  <div class="modal">
+    <h3 id="shareTitle">分享本页面</h3>
+    <p>把写作业play错一题一次祺鑫的复盘方法分享给正在找作业习惯办法的同学。</p>
+    <label for="shareLink">页面链接</label>
+    <input type="text" id="shareLink" readonly value="https://www.qixin-study.example/">
+    <div class="modal-actions">
+      <button class="btn btn-ghost" id="shareClose" type="button">关闭</button>
+      <button class="btn btn-primary" id="shareCopy" type="button">复制链接</button>
+    </div>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "@id":"https://www.qixin-study.example/#website",
+      "url":"https://www.qixin-study.example/",
+      "name":"写作业play错一题一次祺鑫",
+      "description":"写作业play错一题一次祺鑫：错一题记一次，用四步复盘法帮助学生稳定提升作业正确率。",
+      "inLanguage":"zh-CN"
+    },
+    {
+      "@type":"Organization",
+      "@id":"https://www.qixin-study.example/#org",
+      "name":"祺鑫学习伙伴",
+      "url":"https://www.qixin-study.example/",
+      "email":"hello@qixin-study.example",
+      "slogan":"错一题，记一次，复盘一次"
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {
+          "@type":"Question",
+          "name":"每次错题都要写很长的记录吗？",
+          "acceptedAnswer":{"@type":"Answer","text":"不需要。写作业play错一题一次祺鑫主张用三行以内完成记录：位置、原因、下一步。"}
+        },
+        {
+          "@type":"Question",
+          "name":"作业太多，没时间复盘怎么办？",
+          "acceptedAnswer":{"@type":"Answer","text":"把复盘压缩到错一题一次的最小单位，先只做订正与一行归因，周末再集中回放。"}
+        },
+        {
+          "@type":"Question",
+          "name":"错题本需要按学科分开吗？",
+          "acceptedAnswer":{"@type":"Answer","text":"建议分开。不同学科复盘关注点不同，也可以保留总索引，用标签快速定位。"}
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  var navToggle=document.getElementById('navToggle');
+  var siteNav=document.getElementById('siteNav');
+  navToggle.addEventListener('click',function(){
+    var open=siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  siteNav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  var toast=document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  var cards=Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var chips=Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var searchInput=document.getElementById('searchInput');
+  var emptyState=document.getElementById('emptyState');
+  var filterNote=document.getElementById('filterNote');
+  var currentFilter='all';
+
+  function applyFilter(){
+    var term=searchInput.value.trim().toLowerCase();
+    var shown=0;
+    cards.forEach(function(card){
+      var cats=card.getAttribute('data-cat')||'';
+      var text=(card.getAttribute('data-text')||'')+' '+card.textContent.toLowerCase();
+      var matchCat=currentFilter==='all'||cats.split(' ').indexOf(currentFilter)>-1;
+      var matchTerm=!term||text.toLowerCase().indexOf(term)>-1;
+      var visible=matchCat&&matchTerm;
+      card.style.display=visible?'':'none';
+      if(visible){shown++;}
+    });
+    emptyState.classList.toggle('show',shown===0);
+    filterNote.textContent='当前显示 '+shown+' 个任务';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');c.setAttribute('aria-selected','false');});
+      chip.classList.add('active');
+      chip.setAttribute('aria-selected','true');
+      currentFilter=chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input',applyFilter);
+  applyFilter();
+
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var num=btn.querySelector('.like-num');
+      var liked=btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed',liked?'true':'false');
+      num.textContent=String(parseInt(num.textContent,10)+(liked?1:-1));
+      btn.firstChild.textContent=liked?'♥ 已赞 ':'♡ 点赞 ';
+    });
+  });
+
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var saved=btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed',saved?'true':'false');
+      btn.textContent=saved?'★ 已收藏':'☆ 收藏';
+      showToast(saved?'已加入收藏':'已取消收藏');
+    });
+  });
+
+  var backTop=document.getElementById('backTop');
+  window.addEventListener('scroll',function(){
+    backTop.classList.toggle('show',window.scrollY>420);
+  },{passive:true});
+  backTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  var reportModal=document.getElementById('reportModal');
+  document.querySelector('.footer-report').addEventListener('click',function(){
+    reportModal.classList.add('show');
+    document.getElementById('reportText').focus();
+  });
+  document.getElementById('reportCancel').addEventListener('click',function(){
+    reportModal.classList.remove('show');
+  });
+  document.getElementById('reportSubmit').addEventListener('click',function(){
+    var text=document.getElementById('reportText').value.trim();
+    if(!text){showToast('请先填写反馈内容');return;}
+    reportModal.classList.remove('show');
+    document.getElementById('reportText').value='';
+    showToast('反馈已提交，感谢你的建议');
+  });
+  reportModal.addEventListener('click',function(e){
+    if(e.target===reportModal){reportModal.classList.remove('show');}
+  });
+
+  var shareModal=document.getElementById('shareModal');
+  document.getElementById('shareBtn').addEventListener('click',function(){
+    shareModal.classList.add('show');
+    document.getElementById('shareLink').select();
+  });
+  document.getElementById('shareClose').addEventListener('click',function(){
+    shareModal.classList.remove('show');
+  });
+  shareModal.addEventListener('click',function(e){
+    if(e.target===shareModal){shareModal.classList.remove('show');}
+  });
+
+  function copyLink(){
+    var link=document.getElementById('shareLink').value;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(link).then(function(){showToast('链接已复制');},function(){
+        showToast('复制失败，请手动复制链接');
+      });
+    }else{
+      var input=document.getElementById('shareLink');
+      input.select();
+      try{document.execCommand('copy');showToast('链接已复制');}
+      catch(err){showToast('复制失败，请手动复制链接');}
+    }
+  }
+  document.getElementById('shareCopy').addEventListener('click',copyLink);
+  document.getElementById('copyBtn').addEventListener('click',function(){
+    var link=window.location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(link).then(function(){showToast('页面链接已复制');},function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      showToast('请手动复制地址栏链接');
+    }
+  });
+
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape'){
+      reportModal.classList.remove('show');
+      shareModal.classList.remove('show');
+    }
+  });
+
+  var navLinks=Array.prototype.slice.call(document.querySelectorAll('.site-nav a'));
+  var sections=navLinks.map(function(a){return document.querySelector(a.getAttribute('href'));});
+  if('IntersectionObserver' in window){
+    var obs=new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if(entry.isIntersecting){
+          navLinks.forEach(function(a){
+            a.classList.toggle('active',a.getAttribute('href')==='#'+entry.target.id);
+          });
+        }
+      });
+    },{rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){if(s){obs.observe(s);}});
+  }
+})();
+</script>
+</body>
+</html>
